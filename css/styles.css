@@ -61,11 +61,6 @@
     --cup: #050807;
     --focus: #f0e2c0;
   }
-
-  ::selection {
-    background: #8ed4a4;
-    color: #0e1712;
-  }
 }
 
 *,
@@ -110,6 +105,13 @@ button { font: inherit; color: inherit; }
 ::selection {
   background: var(--turf-deep);
   color: var(--bg);
+}
+
+@media (prefers-color-scheme: dark) {
+  ::selection {
+    background: #8ed4a4;
+    color: #0e1712;
+  }
 }
 
 .skip {
