@@ -37,19 +37,13 @@
 :root {
   color-scheme: light;
   --bg: #f4efe4;
-  --sand: #e6d3ae;
   --ink: #16281e;
   --muted: #3c5346;
   --line: rgba(22, 40, 30, 0.16);
   --turf: #1a6840;
   --turf-deep: #10281c;
-  --mint: #d5f0df;
-  --flag: #9c342c;
   --cup: #0c1210;
   --focus: #0c3d24;
-  --field: #10281c;
-  --field-ink: #f4efe4;
-  --field-muted: #c9d7cc;
   --serif: Fraunces, "Iowan Old Style", Palatino, Georgia, serif;
   --sans: Figtree, "Avenir Next", "Segoe UI", sans-serif;
   --page: 72rem;
@@ -59,24 +53,13 @@
   :root {
     color-scheme: dark;
     --bg: #0e1712;
-    --sand: #1c2b22;
     --ink: #f3eee4;
     --muted: #c5d1c6;
     --line: rgba(243, 238, 228, 0.16);
     --turf: #8ed4a4;
     --turf-deep: #07110c;
-    --mint: #173528;
-    --flag: #f0b2aa;
     --cup: #050807;
     --focus: #f0e2c0;
-    --field: #07110c;
-    --field-ink: #f3eee4;
-    --field-muted: #c5d1c6;
-  }
-
-  ::selection {
-    background: #8ed4a4;
-    color: #0e1712;
   }
 }
 
@@ -121,7 +104,14 @@ button { font: inherit; color: inherit; }
 
 ::selection {
   background: var(--turf-deep);
-  color: var(--field-ink);
+  color: var(--bg);
+}
+
+@media (prefers-color-scheme: dark) {
+  ::selection {
+    background: #8ed4a4;
+    color: #0e1712;
+  }
 }
 
 .skip {
@@ -233,15 +223,11 @@ button { font: inherit; color: inherit; }
 }
 
 .hero,
-.field,
-.sand,
-.section,
-.maker,
 .page-hero { scroll-margin-top: 5.25rem; }
 
 /* Home */
 
-.hero { padding: 2.25rem 0 3.5rem; }
+.hero { padding: 2.75rem 0 4.5rem; }
 
 .hero-grid {
   display: grid;
@@ -288,31 +274,11 @@ h2 {
 
 .hero-actions { margin-top: 1.5rem; }
 
-.hardware {
-  margin-top: 1rem;
-  max-width: 34rem;
-  color: var(--muted);
-}
-
-.hero-note {
-  margin-top: 1.25rem;
-  max-width: 34rem;
-  font-size: 0.98rem;
-}
-
-.hero-note a,
-.prose a,
 .help-body a,
-.fine a,
-.maker a {
-  text-underline-offset: 0.16em;
-}
+.fine a { text-underline-offset: 0.16em; }
 
-.hero-note a:hover,
-.prose a:hover,
 .help-body a:hover,
-.fine a:hover,
-.maker a:hover { color: var(--turf); }
+.fine a:hover { color: var(--turf); }
 
 /* Device frame. The picture inside is a real capture. */
 
@@ -334,88 +300,12 @@ h2 {
 
 .rig-screen img { width: 100%; height: auto; }
 
-.rig figcaption,
-.stage figcaption {
+.rig figcaption {
   margin-top: 0.7rem;
   font-size: 0.92rem;
   color: var(--muted);
   text-align: center;
 }
-
-.rig--pad { width: min(100%, 460px); }
-
-.rig--pad .rig-bezel {
-  border-radius: 1.5rem;
-  padding: 0.75rem;
-}
-
-.rig--pad .rig-screen { border-radius: 1rem; }
-
-/* Field */
-
-.field {
-  background: var(--field);
-  color: var(--field-ink);
-  padding: 4rem 0;
-}
-
-.field .kicker { color: #d7f3e2; }
-
-.field a { color: var(--field-ink); }
-
-.field a:focus-visible { outline-color: var(--field-ink); }
-
-.split {
-  display: grid;
-  gap: 2.25rem;
-  align-items: center;
-}
-
-.prose p,
-.maker p { margin-top: 0.85rem; max-width: 38rem; }
-
-.field .prose p { color: var(--field-muted); }
-
-.field .prose p strong,
-.prose strong { color: inherit; font-weight: 600; }
-
-.field .prose .attrib {
-  color: var(--field-ink);
-  font-weight: 600;
-}
-
-.sand {
-  background: var(--sand);
-  padding: 4rem 0;
-}
-
-.sand .rig figcaption { color: var(--ink); }
-
-/* Spec */
-
-.spec { margin-top: 1.5rem; }
-
-.spec div {
-  display: grid;
-  gap: 0.3rem;
-  padding: 1rem 0;
-  border-top: 1px solid var(--line);
-}
-
-.spec dt {
-  font-weight: 600;
-}
-
-.spec dd {
-  margin: 0;
-  color: var(--muted);
-}
-
-.section { padding: 4rem 0; }
-
-.section .kicker { margin-bottom: 0.55rem; }
-
-.maker { padding-bottom: 4.5rem; }
 
 /* Help pages */
 
@@ -551,24 +441,7 @@ h2 {
   color: var(--muted);
 }
 
-@media (min-width: 800px) {
-  .spec div {
-    grid-template-columns: 18rem minmax(0, 1fr);
-    gap: 1.5rem;
-    align-items: baseline;
-  }
-}
-
 @media (min-width: 900px) {
-  .split {
-    grid-template-columns: minmax(0, 1fr) minmax(16rem, 0.8fr);
-    gap: 3.5rem;
-  }
-
-  .split--reverse { grid-template-columns: minmax(16rem, 0.72fr) minmax(0, 1fr); }
-
-  .split--reverse .rig { order: -1; }
-
   .help {
     grid-template-columns: 13.5rem minmax(0, 40rem);
     gap: 2.75rem;
@@ -587,7 +460,7 @@ h2 {
 }
 
 @media (min-width: 980px) {
-  .hero { padding-top: 3.25rem; }
+  .hero { padding: 4rem 0 5rem; }
 
   .hero-grid {
     grid-template-columns: minmax(0, 1.05fr) minmax(260px, 0.7fr);

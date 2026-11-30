@@ -32,7 +32,7 @@ https://apps.apple.com/app/id6821444727
 
 ## Screens
 
-Real captures live in `assets/screens/`. The home page shows the iPhone home screen, the iPad home screen, and the iPhone green-speed screen. They are the app, inside a CSS device frame.
+The home page shows the iPhone home screen from `assets/screens/iphone-home.png`, inside a CSS device frame.
 
 ## Type
 
