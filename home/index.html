@@ -4,19 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Puttriot — read that green</title>
-  <meta name="description" content="Puttriot maps a putting green with LiDAR while you walk to the hole, then draws the line and aim point. Live reads need a LiDAR iPhone Pro or iPad Pro.">
-  <meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e1712" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Puttriot scans a putting green with LiDAR, measures slope and break, and draws the putt line and aim point on the real green. Free on the App Store for iPhone and iPad.">
+  <meta name="theme-color" content="#e4ebe4">
   <meta property="og:title" content="Puttriot">
   <meta property="og:description" content="LiDAR maps the green as you walk. The line and the aim point are drawn on the grass.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="../assets/screens/iphone-home.png">
+  <meta property="og:image" content="../assets/screens/ui-putt-line.jpg">
   <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
   <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
   <link rel="manifest" href="../site.webmanifest">
   <link rel="preload" href="../assets/fonts/fraunces-latin-600.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/figtree-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../css/styles.css">
   <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -25,8 +25,11 @@
   <header class="nav">
     <div class="wrap nav-bar">
       <a class="brand" href="../home/">
-        <img src="../assets/icon.svg" width="32" height="32" alt="">
-        Puttriot
+        <span class="brand-row">
+          <img src="../assets/icon.svg" width="30" height="30" alt="">
+          <span class="brand-name">Puttriot</span>
+        </span>
+        <span class="rwb" aria-hidden="true"><span></span><span></span><span></span></span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">
         <span class="nav-toggle-label">Menu</span>
@@ -46,22 +49,71 @@
   <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
-        <div>
+        <div class="hero-copy">
+          <p class="mark">
+            Puttriot
+            <span class="rwb" aria-hidden="true"><span></span><span></span><span></span></span>
+          </p>
           <h1 id="hero-title">Read that green.</h1>
-          <p class="lede">Puttriot maps the surface with LiDAR while you walk slowly toward the hole, phone pointed at the ground.</p>
-          <p class="lede">It measures the slope. Break comes from that slope plus green speed: a stimp you pick, or one adjusted for today’s weather. Then it draws the line and the aim point on the grass.</p>
+          <p class="lede">Walk from your ball toward the hole with a LiDAR iPhone or iPad. Puttriot maps the slope, then draws the break, the line, and where to aim on the real green.</p>
           <div class="hero-actions">
-            <p class="stamp">Coming soon to the App Store</p>
+            <a class="badge badge-hero" href="https://apps.apple.com/us/app/puttriot/id6821444727">
+              <img src="../assets/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="144" height="48">
+            </a>
+            <p class="need">Free on the App Store. Live reads need a LiDAR scanner. Requires iOS&nbsp;27 or later.</p>
           </div>
         </div>
-        <figure class="rig">
-          <div class="rig-bezel">
-            <div class="rig-screen">
-              <img src="../assets/screens/iphone-home.png" width="1206" height="2622" alt="Puttriot home screen on iPhone: Read a green, Try the demo green, and green speed set to 10.0 stimp, Medium.">
+        <figure class="phone">
+          <div class="phone-bezel">
+            <div class="phone-screen">
+              <img src="../assets/screens/ui-putt-line.jpg" width="720" height="1480" alt="Puttriot AR view of a putt: dashed line to the hole, aim 4½ cups left, breaks right 6.7 inches on a 12-foot putt.">
             </div>
           </div>
-          <figcaption>Home screen. The read starts at the ball.</figcaption>
+          <figcaption>Line and aim point on the green.</figcaption>
         </figure>
+      </div>
+    </section>
+
+    <section class="shots" aria-labelledby="shots-title">
+      <div class="wrap">
+        <div class="shots-head">
+          <h2 id="shots-title">From the App Store</h2>
+          <p>Real screens from the listing. Home, the walk, the line, the slope map.</p>
+        </div>
+        <div class="shot-rail">
+          <figure class="shot">
+            <div class="phone-bezel">
+              <div class="phone-screen">
+                <img src="../assets/screens/ui-home.jpg" width="718" height="1560" alt="Puttriot home screen: Read a green, Try the demo green, green speed 10.0 stimp Medium." loading="lazy">
+              </div>
+            </div>
+            <figcaption>Home</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone-bezel">
+              <div class="phone-screen">
+                <img src="../assets/screens/ui-find-hole.jpg" width="720" height="1480" alt="Scanning a green: walk toward the hole with LiDAR points on the grass, Find hole button at 57 percent coverage." loading="lazy">
+              </div>
+            </div>
+            <figcaption>Walk and find the hole</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone-bezel">
+              <div class="phone-screen">
+                <img src="../assets/screens/ui-putt-line.jpg" width="720" height="1480" alt="Putt line overlay with aim point and break readout." loading="lazy">
+              </div>
+            </div>
+            <figcaption>The line</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone-bezel">
+              <div class="phone-screen">
+                <img src="../assets/screens/ui-slope-map.jpg" width="720" height="1480" alt="Tour slope map with color contours, putt path, and break callouts." loading="lazy">
+              </div>
+            </div>
+            <figcaption>Slope map (Tour)</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
   </main>
@@ -74,7 +126,7 @@
           <li><a href="../home/" aria-current="page">Home</a></li>
           <li><a href="../support/">Support</a></li>
           <li><a href="../privacy-policy/">Privacy</a></li>
-          <li><span class="soon-label">Coming soon to the App Store</span></li>
+          <li><a href="https://apps.apple.com/us/app/puttriot/id6821444727">App Store</a></li>
         </ul>
       </div>
       <p class="fine">Contact <a href="mailto:erdunn%2Bgreenreader@mail.grokbot.com">erdunn+greenreader@mail.grokbot.com</a></p>

@@ -1,11 +1,11 @@
 {
   "name": "Puttriot",
   "short_name": "Puttriot",
-  "description": "LiDAR putting reads for iPhone Pro and iPad Pro. The line and the aim point, drawn on the green.",
+  "description": "LiDAR putting reads for iPhone and iPad. The line and the aim point, drawn on the green.",
   "start_url": "home/",
   "display": "standalone",
-  "background_color": "#f4efe4",
-  "theme_color": "#f4efe4",
+  "background_color": "#e4ebe4",
+  "theme_color": "#e4ebe4",
   "icons": [
     {
       "src": "assets/icon-192.png",
