@@ -4,9 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support — Puttriot</title>
-  <meta name="description" content="How a Puttriot read works: LiDAR iPhone Pro and iPad Pro, the walk, Find hole, green speed, WeatherKit, and the demo green.">
-  <meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e1712" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="How a Puttriot read works: LiDAR iPhone Pro and iPad Pro, the walk, Find hole, green speed, WeatherKit, Tour, and the demo green.">
+  <meta name="theme-color" content="#e4ebe4">
   <link rel="preload" href="../assets/fonts/fraunces-latin-600.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
   <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -19,8 +18,11 @@
   <header class="nav">
     <div class="wrap nav-bar">
       <a class="brand" href="../home/">
-        <img src="../assets/icon.svg" width="36" height="36" alt="">
-        <span>Puttriot</span>
+        <span class="brand-row">
+          <img src="../assets/icon.svg" width="30" height="30" alt="">
+          <span class="brand-name">Puttriot</span>
+        </span>
+        <span class="rwb" aria-hidden="true"><span></span><span></span><span></span></span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">
         <span class="nav-toggle-label">Menu</span>
@@ -40,16 +42,21 @@
   <main id="main" tabindex="-1">
     <header class="page-hero">
       <div class="wrap">
-        <p class="plate-id">Manual</p>
+        <p class="eyebrow">Manual</p>
         <h1>Support</h1>
-        <p class="lede">How a read is supposed to work, and what to check when it does not. The app is not on the App Store yet.</p>
+        <p class="lede">How a read is supposed to work, and what to check when it does not. Puttriot is free on the App Store for iPhone and iPad.</p>
+        <div class="hero-actions">
+          <a class="badge badge-hero" href="https://apps.apple.com/us/app/puttriot/id6821444727">
+            <img src="../assets/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="144" height="48">
+          </a>
+        </div>
       </div>
     </header>
     <div class="wrap help">
       <nav class="jump" aria-label="On this page">
         <p>Jump to</p>
         <ol>
-          <li><a href="#not-out">Not out yet</a></li>
+          <li><a href="#get">Get the app</a></li>
           <li><a href="#devices">Devices</a></li>
           <li><a href="#demo">Demo green</a></li>
           <li><a href="#duo">Duo cover</a></li>
@@ -75,11 +82,9 @@
         </ol>
       </nav>
       <article class="help-body">
-        <h2 id="not-out">Not on the App Store yet</h2>
-        <p>There is no public listing to install today. The site shows “Coming soon to the App Store” as a label, not a link.</p>
-        <p>This page is the manual, written so the behavior is described before you are standing on a green with a tee time. If a shipped version disagrees with a sentence here, the app in your hand is the thing to trust and this page gets corrected. We would rather fix a sentence than leave you with a confident wrong one.</p>
-        <p class="store">Coming soon to the App Store</p>
-
+        <h2 id="get">Get the app</h2>
+        <p>Puttriot is on the App Store: free to install, with an optional Tour upgrade. Requires iOS&nbsp;27 or later. The <a href="https://apps.apple.com/us/app/puttriot/id6821444727">App Store listing</a> is the authority on the current version, price, and system requirement.</p>
+        <p>If a shipped build disagrees with a sentence here, trust the app in your hand and tell us. We would rather fix a sentence than leave you with a confident wrong one.</p>
         <h2 id="devices">Which device you need</h2>
         <p>Puttriot runs on iPhone and iPad. A live read — scanning a real green and drawing the line — is a different thing from the demo green and the speed tools. Only LiDAR devices do the live read.</p>
         <div class="table-wrap">
@@ -89,15 +94,15 @@
             </thead>
             <tbody>
               <tr>
-                <td>iPhone 12 Pro or 12 Pro Max, 13 Pro or 13 Pro Max, 14 Pro or 14 Pro Max, 15 Pro or 15 Pro Max, 16 Pro or 16 Pro Max, and later Pro or Pro Max models that still include a LiDAR scanner</td>
+                <td>iPhone 12 Pro or 12 Pro Max, 13 Pro or 13 Pro Max, 14 Pro or 14 Pro Max, 15 Pro or 15 Pro Max, 16 Pro or 16 Pro Max, 17 Pro or 17 Pro Max, 18 Pro or 18 Pro Max — Pro and Pro Max models that include a LiDAR scanner</td>
                 <td>A live read. The surface is built with the LiDAR scanner and ARKit.</td>
               </tr>
               <tr>
-                <td>iPad Pro with LiDAR. That is the 2020 iPad Pro models and later. The 2018 iPad Pro does not have the scanner.</td>
+                <td>iPad Pro with LiDAR. That is iPad Pro 11‑inch (2nd generation and later, including M4 and M5), iPad Pro 12.9‑inch (4th generation and later), and iPad Pro 13‑inch (M4 and M5). The 2018 iPad Pro models do not have the scanner.</td>
                 <td>The same live read. You still walk the putt with the screen pointed at the ground.</td>
               </tr>
               <tr>
-                <td>Any other iPhone or iPad, including non-Pro iPhones and iPads without LiDAR</td>
+                <td>Any other iPhone or iPad, including non‑Pro iPhones and iPads without LiDAR</td>
                 <td>The demo green and the green-speed tools. No live read. The app does not scan a real green with the camera and call it a read.</td>
               </tr>
               <tr>
@@ -107,7 +112,7 @@
             </tbody>
           </table>
         </div>
-        <p>You do not need the newest Pro to get LiDAR. A 12 Pro still has the scanner. You do need a device that can run the iOS version the App Store will require. When the listing exists, that listing is the authority on the minimum system, not this paragraph.</p>
+        <p>You do not need the newest Pro to get LiDAR. A 12 Pro still has the scanner. You do need a device that can run iOS&nbsp;27 or later, which is what the App Store listing requires today.</p>
         <p>Storage is ordinary for a small utility: the app itself, plus the practice putts you choose to keep. A scan of one green is not a video you are meant to store. If a device is already full of photos, clear some room before you blame the reader.</p>
 
         <h2 id="demo">The demo green</h2>
@@ -118,8 +123,7 @@
         <p>On iPhone, the Duo cover display shows the read summary. It is a short view of the read you already have. It does not walk the green for you.</p>
 
         <h2 id="tour">Tour</h2>
-        <p>Tour is optional. It is a subscription: monthly, yearly, or lifetime. Apple sells it and bills it. Puttriot does not make an account for it. Tour unlocks extras in the app.</p>
-        <p>This page does not list prices or invent the extras. When the App Store listing is public, that listing is where both are spelled out. If a sentence here ever disagrees with the listing, the listing wins and this page gets edited.</p>
+        <p>Tour is optional. Apple sells it through the App Store as monthly, yearly (with a free one-week trial), or a one-time lifetime purchase. Puttriot does not make an account for it. Tour unlocks extras such as the capture zone, slope map, green speed measurement, saved greens, stats, and line styles. Prices and the current feature list are on the App Store listing; if this page and the listing ever disagree, the listing wins.</p>
 
         <h2 id="before">Before you scan</h2>
         <p>Pick a putt you can walk. Eight to thirty feet is the range where a read earns its keep. Inside four feet you can usually see the break with your eyes, and the phone is mostly in the way. Past forty feet you are often dealing with more than one slope, a tier, or a putt you should be lagging anyway. The app can still look, but do not expect one clean aim point to describe a putt that changes its mind halfway.</p>
@@ -159,7 +163,7 @@
 
         <h2 id="pace">Pace and stimp</h2>
         <p>Stimp is how far a ball rolls on a flat green when it is released from the standard ramp. A slow public green might be an 8. A decent club green is often around 9 to 11. A fast tournament green can be 12 or 13, sometimes more. Those are golf’s numbers. They are not a promise about what this app measured.</p>
-        <p>Puttriot has green-speed presets. Pick the one that matches the green you are standing on, or enter a number you actually know. The phone does not measure stimp off a picture of the grass. A preset is a starting point. If the superintendent has a number posted, use that.</p>
+        <p>Puttriot has green-speed presets. Pick the one that matches the green you are standing on, or enter a number you actually know. The phone does not measure stimp off a picture of the grass. A preset is a starting point. If the superintendent has a number posted, use that. Tour can unlock green speed measurement in the app; that still is not a claim that every green you meet will match a single number forever.</p>
         <p>Apple WeatherKit can adjust that speed for the weather. To do it, the app uses an approximate location, rounded to about 1 kilometer, and asks Apple for a forecast. That request is for the weather, not a map of your rounds. You can ignore the adjustment and keep the number you chose. If you refuse location, the presets still work.</p>
         <p class="attrib">Weather data provided by Apple Weather.</p>
         <p>If you do not know the speed, do not pick the fastest preset because it sounds professional. Use a slower preset for an ordinary park or municipal green unless the surface is obviously quick, and a quicker one for a private club green that feels slick under your feet. Then call the pace a model.</p>
@@ -207,7 +211,7 @@
         <ul>
           <li>It will not do a live read on a device without LiDAR. There is no camera scan of a real green.</li>
           <li>It will not read a putt from a photograph you took last week.</li>
-          <li>It will not measure stimp off the grass. Presets and a weather adjustment are not a stimpmeter.</li>
+          <li>It will not measure stimp off the grass by looking at a picture. Presets and a weather adjustment are not a stimpmeter.</li>
           <li>It will not see grain.</li>
           <li>It will not see wind.</li>
           <li>It will not putt the ball, pick a club, or caddie a full hole.</li>
@@ -221,7 +225,7 @@
         <p>If the device asks for your contacts, your photo library, the microphone, or Bluetooth, deny it and check this page. Those are not used. Update iOS when you can. ARKit changes with the system. An ancient iOS and a new app are a bad pair, and the App Store will usually refuse the install before you have to debug it.</p>
 
         <h2 id="site">This website</h2>
-        <p>The site is three pages: <a href="../home/">home</a>, this one, and the <a href="../privacy-policy/">privacy policy</a>. There is no login, no practice-putt cloud, and no mailing list. Nothing you type here is stored, because there is nowhere to type. If a link fails, reload. “Coming soon to the App Store” is a label. It is not a link.</p>
+        <p>The site is three pages: <a href="../home/">home</a>, this one, and the <a href="../privacy-policy/">privacy policy</a>. There is no login, no practice-putt cloud, and no mailing list. Nothing you type here is stored, because there is nowhere to type. If a link fails, reload.</p>
 
         <h2 id="write">Writing to us</h2>
         <p>Email <a href="mailto:erdunn%2Bgreenreader@mail.grokbot.com">erdunn+greenreader@mail.grokbot.com</a>.</p>
@@ -238,7 +242,7 @@
           <li><a href="../home/">Home</a></li>
           <li><a href="../support/" aria-current="page">Support</a></li>
           <li><a href="../privacy-policy/">Privacy</a></li>
-          <li><span class="soon-label">Coming soon to the App Store</span></li>
+          <li><a href="https://apps.apple.com/us/app/puttriot/id6821444727">App Store</a></li>
         </ul>
       </div>
       <p class="fine">Contact <a href="mailto:erdunn%2Bgreenreader@mail.grokbot.com">erdunn+greenreader@mail.grokbot.com</a></p>
