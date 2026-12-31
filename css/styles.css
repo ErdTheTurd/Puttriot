@@ -311,10 +311,14 @@ button { font: inherit; color: inherit; }
   color: var(--ink);
 }
 
-/* Hero wordmark only: fold the brand red/navy into the letters (no flag bars). */
-.mark-p { color: var(--red); }
-.mark-body { color: var(--ink); }
-.mark-t { color: var(--blue); }
+/* Hero wordmark only: PU red, TTRI white (thin dark stroke), OT navy. */
+.mark-pu { color: var(--red); }
+.mark-ttri {
+  color: #fff;
+  -webkit-text-stroke: 0.045em var(--ink);
+  paint-order: stroke fill;
+}
+.mark-ot { color: var(--blue); }
 
 h1, h2, .brand-name {
   font-family: var(--serif);
